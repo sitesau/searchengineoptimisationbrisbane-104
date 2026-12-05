@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1098,
+  "structure": "umbrella",
+  "slug": "searchengineoptimisationbrisbane-104",
+  "project": "seo-services-brisbane-faq-5631e7a01593f9891d7d746450f2a8145adae",
+  "parent_t1_ref": "searchengineoptimisationbrisbane-151",
+  "node_role": "feeder",
+  "money_target": "searchengineoptimisationbrisbane.com.au",
+  "primary_kw": "seo services brisbane faq",
+  "intended_url": "https://aumedia.neocities.org/seo-services-brisbane-faq-5631e7a01593f9891d7d746450f2a8145adae/",
+  "tier": "T2",
+  "writeback_nonce": "19b7d01d0b21196b",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/searchengineoptimisationbrisbane-151/",
+      "anchor": "more on seo services brisbane red flags",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
